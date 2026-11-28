@@ -1,0 +1,20 @@
+# Competition data
+work/image/
+work/layer_masks/
+data/
+datasets/
+
+# Model checkpoints and predictions
+*.pdparams
+*.pdopt
+*.pdmodel
+checkpoints/
+outputs/
+work/Layer_Segmentations/
+
+# Python / notebook artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
